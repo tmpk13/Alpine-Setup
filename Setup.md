@@ -9,12 +9,15 @@ mkdir ~/.config/
 
 git clone https://github.com/tmpk13/lazy-nvim-config.git
 cp -r lazy-nvim-config/nvim ~/.config/
+rm -fr lazy-nvim-config
 
 doas apk add lazygit
 doas apk add neovim
 
 echo """
 function n
-    
+    command nvim $argv
 end
 """ >> ~/.config/fish/functions/n.fish
+
+
