@@ -20,4 +20,4 @@ function n
 end
 """ >> ~/.config/fish/functions/n.fish
 
-
+doas apk add mise
